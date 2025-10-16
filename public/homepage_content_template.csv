@@ -1,0 +1,62 @@
+key,type,recommended_aspect_ratio,min_dimensions_px,file_name,alt_text,copy_guidelines,example
+SiteName,text,,,,,Studio brand name exactly as you'd like it displayed.,Body Genius Studio
+Tagline,text,,,,,Short promise line for hero.,Precision in Motion. Calm in Strength.
+HeroSubtext,long_text,,,,,1–2 sentences about what you offer and why it matters.,"Pilates, Yoga, and Karate under one roof — small classes, individual attention, real results."
+BookingURL,url,,,,,Link to Calendly/SimplyBook/Square booking.,https://calendly.com/bodygenius
+Address,text,,,,,"Street, suburb, city.","12 Oak Ave, Parkview, Johannesburg"
+Phone,text,,,,,International format preferred.,+27 82 123 4567
+Email,email,,,,,Studio contact email.,hello@bodygenius.co.za
+InstagramURL,url,,,,,Public IG profile link.,https://instagram.com/bodygenius
+MapEmbedURL,url,,,,,Google Maps embed URL (Share → Embed a map).,https://www.google.com/maps/embed?...
+OpeningHours,text,,,,,"Schema-friendly hours; comma-separated (e.g., Mo-Fr 06:00-20:00, Sa 07:00-13:00).","Mo-Fr 06:00-20:00, Sa 07:00-13:00"
+Logo,image,square,64x64+,BodyGeniusLogo.svg,Body Genius logo,Already provided; place in /public/BodyGeniusLogo.svg,
+OGImage,image,1200x630,1200x630,og.jpg,Body Genius open graph image,Use a clean banner with logo + tagline.,
+HeroImage,image,5:4,1600x1280,hero.jpg,Clients training at the studio,"Bright, uncluttered, people in motion; consent obtained.",
+StudioImage,image,5:4,1600x1280,studio.jpg,Pilates equipment and mat area,Spotless space and equipment hero shot.,
+ClassPilatesImage,image,4:3,1600x1200,class-pilates.jpg,Reformer Pilates session,Show Reformer/Tower in use.,
+ClassYogaImage,image,4:3,1600x1200,class-yoga.jpg,Yoga flow pose,"Calm, aligned posture.",
+ClassKarateImage,image,4:3,1600x1200,class-karate.jpg,Karate training,Action stance; crisp gi.,
+Coach1Image,image,4:3,1200x900,coach-1.jpg,Coach portrait 1,"Neutral background, soft light, slight smile.",
+Coach2Image,image,4:3,1200x900,coach-2.jpg,Coach portrait 2,"Neutral background, soft light, slight smile.",
+Value_1_Title,text,,,,,1–2 words.,Qualified
+Value_1_Sub,text,,,,,Short proof point.,15+ years’ experience
+Value_2_Title,text,,,,,1–2 words.,Personal
+Value_2_Sub,text,,,,,Short proof point.,Max 8 per class
+Value_3_Title,text,,,,,1–2 words.,Equipment
+Value_3_Sub,text,,,,,Short proof point.,Reformer • Tower • Chair
+Value_4_Title,text,,,,,1–2 words.,Results
+Value_4_Sub,text,,,,,Short proof point.,Mobility • Core • Focus
+Class1_Title,text,,,,,Service name.,Reformer Pilates
+Class1_Desc,long_text,,,,,One-sentence benefit-focused description.,Build deep core strength and alignment using professional equipment.
+Class2_Title,text,,,,,,Yoga Flow
+Class2_Desc,long_text,,,,,,"Vinyasa for energy, Yin for recovery. Breath, mobility, and calm focus."
+Class3_Title,text,,,,,,Karate
+Class3_Desc,long_text,,,,,,"Traditional Shotokan for adults & kids. Discipline, confidence, and power."
+Equip_1,text,,,,,One item per row.,Balanced Body Reformer
+Equip_2,text,,,,,One item per row.,Tower / Cadillac
+Equip_3,text,,,,,One item per row.,Wunda Chair
+Equip_4,text,,,,,One item per row.,Barrels & Props
+Equip_5,text,,,,,One item per row.,Mats & Blocks
+Coach1_Name,text,,,,,Full name as displayed.,Jane Smith
+Coach1_Role,text,,,,,Title/discipline.,Senior Pilates & Yoga Instructor
+Coach1_Bio,long_text,,,,,2–3 lines focusing on qualifications/outcomes.,"Comprehensive Pilates certified, yoga teacher, rehab-focused with 10+ years’ experience."
+Coach2_Name,text,,,,,,John Smith
+Coach2_Role,text,,,,,,Karate Sensei & Functional Trainer
+Coach2_Bio,long_text,,,,,,"Shotokan Karate black belt and movement coach. Focused on discipline, power, and form."
+Testimonial_1,long_text,,,,,,My back pain disappeared within weeks. Small classes make all the difference.
+Testimonial_2,long_text,,,,,,I feel stronger and calmer — the perfect balance of challenge and care.
+Testimonial_3,long_text,,,,,,"Our child’s confidence shot up through Karate. Positive, disciplined environment."
+FAQ1_Q,text,,,,,,Do I need experience?
+FAQ1_A,long_text,,,,,,No. We teach from first-timers to advanced athletes and adapt every session.
+FAQ2_Q,text,,,,,,What should I bring?
+FAQ2_A,long_text,,,,,,Comfortable clothes and water. We provide mats and all equipment.
+FAQ3_Q,text,,,,,,Do you offer private rehab?
+FAQ3_A,long_text,,,,,,"Yes, one-to-one sessions tailored to injury history and goals."
+FAQ4_Q,text,,,,,,Is there parking?
+FAQ4_A,long_text,,,,,,"Yes, safe on-site/nearby parking. See your booking confirmation for details."
+PageTitle,text,,,,,~60 characters including city/area.,Body Genius — Pilates • Yoga • Karate in Johannesburg
+MetaDescription,long_text,,,,,~150 characters focused on benefits + location.,"Professional Pilates, Yoga & Karate studio. Small classes, expert coaches, real results. Book your first session today."
+City,text,,,,,,Johannesburg
+Region,text,,,,,,Gauteng
+PostalCode,text,,,,,,2193
+CountryCode,text,,,,,,ZA
